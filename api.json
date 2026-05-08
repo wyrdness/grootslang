@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/grootslang",
     "maintainers": [
       {
@@ -16,72 +16,123 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "grootslang",
     "name": "Grootslang",
-    "aliases": [],
-    "category": "ELEPHANTOPYTHON_HYPOTHETICUS_(INFORMAL_DESIGNATION)",
-    "subcategory": "| Suitability | Description |",
+    "aliases": [
+      { "name": "Grootslang", "language": "Afrikaans / Dutch", "meaning": "'great snake' or 'big serpent'" },
+      { "name": "The Wonder Hole serpent", "region": "Richtersveld, South Africa" }
+    ],
+    "category": "CRYPTID",
+    "subcategory": "Megafauna serpent (Southern African folklore)",
     "tags": [
-      "folklore",
-      "mythology"
+      "cryptid",
+      "south-africa",
+      "richtersveld",
+      "serpent",
+      "diamond",
+      "folklore"
     ],
     "status": "documented",
     "description": {
-      "summary": "The Grootslang (Afrikaans: \\\"great snake\\\" or \\\"big serpent\\\") represents one of Southern Africa's most intriguing cryptozoological legends—a colossal hybrid creature combining elephantine and serpentine characteristics, said to dwell in deep caverns beneath the Richtersveld region of South Africa's Northern Cape.",
-      "full": "The Grootslang (Afrikaans: \\\"great snake\\\" or \\\"big serpent\\\") represents one of Southern Africa's most intriguing cryptozoological legends—a colossal hybrid creature combining elephantine and serpentine characteristics, said to dwell in deep caverns beneath the Richtersveld region of South Africa's Northern Cape. According to tradition, this primordial beast predates humanity itself, created in the world's earliest days when the gods were still learning their craft. The creature is described as possessing an elephant's head, trunk, and sometimes forelegs, with a massive serpentine body stretching 40 to 60 feet in length. Some accounts describe it as large as several elephants combined, with scales covering its snake-like posterior sections and thick gray or brown hide on its elephantine portions. The Grootslang supposedly guards vast diamond deposits in underground caverns, its lair glittering with precious stones accumulated over millennia. Richtersveld Khoekhoe and San traditional stories position the Grootslang as a primordial error—when the gods first created animals, they made this creature too powerful, too clever, and too dangerous. Realizing their mistake, the deities separated the Grootslang into two species: elephants (intelligent but manageable) and serpents (dangerous but smaller). However, one original Grootslang escaped into deep caves, where it bred, creating a lineage of these hybrid monsters that persist to the present day. The legend gained wider attention during the late 19th and early 20th centuries when South Africa's diamond rush brought prospectors to the remote Richtersveld. Stories emerged of miners discovering impossibly large serpentine tracks, mysterious disappearances near certain caves, and local warnings about \\\"wonder-gat\\\" (wonder hole)—a deep water-filled cavern system supposedly inhabited by the Grootslang. The creature became incorporated into Afrikaner frontier mythology alongside indigenous traditions. Contemporary cryptozoology debates whether the Grootslang represents cultural memory of extinct megafauna (such as giant pythons or prehistoric mammals), misidentification of known species, pure folklore, or potentially an undiscovered large animal inhabiting the region's extensive unexplored cave systems. The Richtersveld remains one of Africa's most remote and geologically ancient areas, making it theoretically possible for large creatures to avoid detection."
+      "summary": "The Grootslang is a giant serpent of South African folklore, said to inhabit a deep cave (the 'Wonder Hole') in the Richtersveld and to guard a hoard of diamonds.",
+      "full": "The Grootslang (Afrikaans: 'great snake') is a legendary serpent of the Richtersveld region of the Northern Cape, South Africa. Local Khoekhoe and settler tradition describes it as enormous — Lawrence G. Green's 1936 book Grow Lovely, Growing Old and F. C. Cornell's 1920 The Glamour of Prospecting record claims of a serpent forty to fifty feet long leaving tracks three feet wide. The creature is said to dwell in a particular cave, the so-called 'Wonder Hole' or 'Bottomless Pit', which 19th-century prospector lore connected by underground passages either to the Atlantic or to the Orange River. According to Cornell and Green, settler tradition held that the cave's diamonds were either guarded by, or inhabited by, the Grootslang. The disappearance in 1917 of businessman Peter Grayson at the Wonder Hole was associated, in some retellings, with the creature. Green himself proposed that the legend originated in exaggerated reports of large native African pythons (Python natalensis) reaching up to twenty-five feet, with the supernatural and elephantine elements added in oral and printed retelling. Modern cryptozoological accounts (notably Carol Rose, Giants, Monsters and Dragons, 2000) introduce the elephant-headed and trunked variant of the Grootslang, but this hybrid form does not appear in the older Cornell / Green sources."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Afrikaans / Dutch grootslang, from groot ('great') + slang ('snake').",
+      "meaning": "'Great snake' or 'big serpent'.",
+      "first_use": "Western print: F. C. Cornell, The Glamour of Prospecting (1920); recorded earlier in Khoekhoe oral tradition."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "ELEPHANTOPYTHON_HYPOTHETICUS_(INFORMAL_DESIGNATION)",
-      "type": "| Suitability | Description |",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "CRYPTID",
+      "type": "Serpent / megafaunal reptile",
+      "subtype": "Cave-dwelling guardian",
+      "variant": "Standard South African ('great snake'); 20th-c. cryptozoological elephant–serpent hybrid variant"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "inkanyamba", "name": "Inkanyamba", "relationship": "similar", "description": "Zulu and Xhosa serpentine water-spirit of the eastern South African highlands" },
+      { "id": "mokele-mbembe", "name": "Mokele-Mbembe", "relationship": "similar", "description": "Central African cryptid said to inhabit Likouala-aux-Herbes" },
+      { "id": "lukwata", "name": "Lukwata", "relationship": "similar", "description": "Lake Victoria serpentine cryptid" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["dark brown", "black"],
+      "features": [
+        { "feature": "Massive serpentine body", "description": "Reportedly 40–50 feet (12–15 m) long with tracks ~3 feet wide", "frequency": "always" },
+        { "feature": "Cave-dwelling", "description": "Said to inhabit the 'Wonder Hole' near Bushmanland / Richtersveld", "frequency": "always" },
+        { "feature": "Diamond-eyed (variant)", "description": "Some accounts describe diamonds in the eye sockets", "frequency": "occasional" },
+        { "feature": "Elephant features (modern variant)", "description": "Carol Rose's 2000 retelling adds an elephant-like head and forelimbs; not present in Cornell or Green", "frequency": "rare" }
+      ],
+      "morphology": "Older South African sources describe a giant snake; the elephant-headed hybrid is a late-20th-century cryptozoological elaboration."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Guardian of a diamond hoard", "description": "Said to protect a hoard of diamonds within or near the Wonder Hole", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Use of submerged passages", "description": "Tradition links the Wonder Hole to the sea or the Orange River through long subterranean tunnels", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
       "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["deep caves", "underground rivers", "remote desert mountains of the Richtersveld"],
+      "patterns": [
+        "Said to ambush prospectors and explorers near the Wonder Hole",
+        "Associated with the 1917 Peter Grayson disappearance"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "South African folklore confined to the Richtersveld region of the Northern Cape, especially the cave called the Wonder Hole.",
+      "continents": ["Africa"],
+      "countries": ["South Africa"],
+      "regions": ["Northern Cape", "Richtersveld", "lower Orange River"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Wonder Hole / Bottomless Pit",
+        "location": {
+          "description": "Cave in the Richtersveld region of the Northern Cape, the centre of the Grootslang tradition",
+          "country": "South Africa",
+          "region": "Northern Cape (Richtersveld)"
+        },
+        "peak_period": "late 19th c. – early 20th c.",
+        "notes": "Described by Cornell (1920) and Green (1936) as the legendary lair of the Grootslang."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1920",
+        "circa": false,
+        "source": "F. C. Cornell, The Glamour of Prospecting (1920)"
+      },
+      "peak_activity_periods": [
+        { "period": "1900s–1930s", "description": "Diamond rush in the Richtersveld; settler-prospector lore peaks" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Khoekhoe (Nama) oral tradition of the Richtersveld, augmented by Afrikaner prospector folklore during the late 19th- and early 20th-century diamond rush.",
+      "earliest_accounts": "F. C. Cornell, The Glamour of Prospecting (London: T. Fisher Unwin, 1920); Lawrence G. Green, Grow Lovely, Growing Old (1936) and several later works.",
+      "folklore_connections": "Sits within a Southern African tradition of giant water- and cave-snakes, including the Inkanyamba and various 'rain serpents'."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1917", "event": "Disappearance of businessman Peter Grayson near the Wonder Hole", "significance": "Anchor incident in modern Grootslang legend", "source": "Wikipedia, 'Grootslang'" },
+      { "date": "1920", "event": "F. C. Cornell publishes The Glamour of Prospecting, recording Grootslang and Wonder Hole stories", "significance": "First major Western print account", "source": "Cornell, F. C. (1920)" },
+      { "date": "1936", "event": "Lawrence G. Green publishes Grow Lovely, Growing Old with detailed Grootslang and Wonder Hole material", "significance": "Most-cited mid-20th-century source", "source": "Green, L. G. (1936)" },
+      { "date": "2000", "event": "Carol Rose's Giants, Monsters and Dragons codifies the elephantine-serpent hybrid version of the Grootslang in English-language reference", "significance": "Origin of the modern hybrid description circulated online", "source": "Rose, C. (2000)" }
+    ],
+    "modern_era": "The Grootslang has become a staple of online cryptozoology and African mythology compendia, with the 'elephant-snake' hybrid form dominant in 21st-century retellings even though it is absent from the older sources."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -89,38 +140,129 @@
       "disputed": 0,
       "debunked": 0
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "grootslang-sighting-1917-grayson",
+        "name": "Disappearance of Peter Grayson",
+        "date": { "value": "1917-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Wonder Hole cave, Richtersveld, Northern Cape, South Africa",
+          "country": "South Africa",
+          "region": "Northern Cape"
+        },
+        "witnesses": { "count": 0, "types": ["No direct witnesses; report is of a disappearance"] },
+        "description": "Businessman Peter Grayson is reported to have disappeared in 1917 near the Wonder Hole. Local oral tradition connected the event to the Grootslang; documentary corroboration is thin.",
+        "credibility": { "rating": "low", "factors": ["No first-hand sighting", "Folkloric attribution", "Sparse documentary record"], "notes": "Often cited in modern Grootslang articles; original year 1917 is given by the Wikipedia entry on the Grootslang." },
+        "sources": ["Wikipedia, 'Grootslang'"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "grootslang-evidence-cornell-1920",
+        "type": "book",
+        "name": "The Glamour of Prospecting",
+        "date": "1920",
+        "description": "F. C. Cornell's memoir of South African prospecting; contains the earliest substantial Western account of the Grootslang and the Wonder Hole.",
+        "status": "verified",
+        "source": "Cornell, F. C. (1920), T. Fisher Unwin"
+      },
+      {
+        "id": "grootslang-evidence-green-1936",
+        "type": "book",
+        "name": "Grow Lovely, Growing Old",
+        "date": "1936",
+        "description": "Journalist Lawrence G. Green's collection of Southern African folklore, including detailed Grootslang stories and the python explanation.",
+        "status": "verified",
+        "source": "Green, L. G. (1936)"
+      }
+    ]
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "Exaggerated python (Green 1936)",
+        "description": "Lawrence G. Green proposed that the Grootslang originated in observations of large African rock pythons (Python natalensis / sebae), reaching up to roughly 25 feet, embellished into the 40–50-foot 'great snake' through retelling.",
+        "proponents": ["Lawrence G. Green"],
+        "evidence_cited": ["Documented existence of large African pythons in the region", "Pattern of legend-amplification across prospector lore"]
+      },
+      {
+        "name": "Cultural memory of extinct megafauna",
+        "description": "Some cryptozoologists propose the Grootslang preserves cultural memory of extinct large African megafauna or unknown reptiles, though without direct evidence.",
+        "proponents": ["modern cryptozoological writers"],
+        "evidence_cited": ["Persistence of giant-snake motifs across Southern African oral tradition"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Settler folklore of the diamond rush",
+        "description": "Sceptical readers treat the Grootslang as a 19th–20th-century settler legend that aggregates Khoekhoe oral motifs with the romance of the South African diamond rush; the modern 'elephant-snake' hybrid is later cryptozoological invention.",
+        "proponents": ["modern folklorists"],
+        "evidence_cited": ["Late and Western origin of the elephant-headed variant", "Concentration of the legend in the diamond-rush period"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": ["Khoekhoe (Nama) oral tradition of the Richtersveld", "Afrikaner / settler diamond-prospecting folklore"],
+      "stories": [
+        "F. C. Cornell's prospecting accounts (1920)",
+        "Lawrence G. Green's anthologised stories (1936)",
+        "Modern English-language cryptozoological accounts"
+      ],
+      "beliefs": "Locally: a serious cautionary tale about the dangers of remote caves and prospecting in the Richtersveld."
+    },
+    "indigenous": {
+      "cultures": ["Khoekhoe (Nama)", "San (Bushman) of the Richtersveld"],
+      "significance": "Part of indigenous knowledge about dangerous places and snake-spirits of the dry Northern Cape mountains.",
+      "sensitivity_note": "Indigenous Khoekhoe and San serpent traditions are distinct from settler-era prospecting yarns and from late-20th-century cryptozoological elaborations.",
+      "respect_guidelines": "Use Khoekhoe and San oral history sources directly where possible; do not conflate them with the Anglophone 'elephant-snake' image."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "F. C. Cornell, The Glamour of Prospecting (1920)",
+        "Lawrence G. Green, Grow Lovely, Growing Old (1936)",
+        "Carol Rose, Giants, Monsters and Dragons (2000)"
+      ],
+      "film_tv": [
+        "Featured in cryptozoology and folklore documentaries (e.g. Travel Channel and Animal Planet creature segments)"
+      ],
+      "games": [
+        "Featured as a creature in tabletop role-playing supplements (e.g. Pathfinder, Dungeons & Dragons fan content)"
+      ],
+      "music": [],
+      "other": [
+        "Recurring topic in online cryptozoology and folklore podcasts"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "F. C. Cornell", "affiliation": "South African prospector / writer", "contribution": "Earliest Western print account of the Grootslang", "period": "1900s–1920s" },
+      { "name": "Lawrence G. Green", "affiliation": "South African journalist", "contribution": "Most-cited mid-20th-century compiler of the legend", "period": "1930s–1960s" },
+      { "name": "Carol Rose", "affiliation": "folklorist", "contribution": "Codified the modern elephantine-serpent variant in English reference", "period": "1990s–2000s" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "No active scientific study; treated within folkloric and cryptozoological literature."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-grootslang", "type": "website", "title": "Grootslang", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Grootslang", "accessed": "2026-05-07" },
+    { "id": "cornell-1920", "type": "book", "title": "The Glamour of Prospecting", "authors": ["F. C. Cornell"], "publication": "T. Fisher Unwin", "date": "1920" },
+    { "id": "green-1936", "type": "book", "title": "Grow Lovely, Growing Old", "authors": ["Lawrence G. Green"], "publication": "Howard Timmins", "date": "1936" },
+    { "id": "rose-2000", "type": "book", "title": "Giants, Monsters, and Dragons: An Encyclopedia of Folklore, Legend, and Myth", "authors": ["Carol Rose"], "publication": "W. W. Norton", "date": "2000", "isbn": "978-0393322118" }
+  ]
 }
